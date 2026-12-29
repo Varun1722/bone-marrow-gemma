@@ -63,6 +63,9 @@ for this model; [NOTES.md](NOTES.md) lists where this differs and why.
 
 * The test images come from the same patients as the training images. The dataset's authors split it at random, and
   this copy has no patient identifiers, so the score says less about cells from a new patient than it appears to.
+* No image file appears twice within a split, and validation shares none with the other two. One file is in both
+  train and test, with a different label in each, and it falls inside the 1,000-image test subset: at most 0.1
+  percentage points on the score.
 * Four classes have fewer than 60 training images. Accuracy is dominated by the common classes; macro F1 is the number
   that shows how the rare ones fare, and with 1,000 test images some rare classes have one example or none.
 * The labels themselves are hard to agree on. The network published with the dataset scores about 73% under strict
