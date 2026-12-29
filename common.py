@@ -65,20 +65,23 @@ def load(model_id, padding_side):
 
 
 def parse(text):
-    """The class an answer names, or -1. Reads "L: metamyelocyte", "(L) metamyelocyte", a lone class name, a lone letter."""
+    """The class an answer names, or -1. Reads "L: metamyelocyte", "(L) metamyelocyte", a class name, a lone letter."""
     t = text.strip().lower().replace("artifact", "artefact")
     for i, name in enumerate(NAMES):                # the two forms Google's notebook accepts
         letter = chr(97 + i)
         if f"{letter}: {name}" in t or f"({letter}) {name}" in t:
             return i
-    found = set()
+    # The untuned model answers "the most likely cell type is a **lymphocyte**" and then explains, naming other
+    # cell types as it does, so the class named first is the answer.
+    first = None
     for i in sorted(range(len(NAMES)), key=lambda i: -len(NAMES[i])):      # longest first: "proerythroblast" before "erythroblast"
-        if NAMES[i] in t:
-            found.add(i)
-            t = t.replace(NAMES[i], " ")
-    if len(found) == 1:
-        return found.pop()
-    m = re.fullmatch(r"\(?([a-u])\)?[.:]?", t.strip()) if not found else None
+        at = t.find(NAMES[i])
+        if at >= 0:
+            first = min(first or (at, i), (at, i))
+            t = t.replace(NAMES[i], " " * len(NAMES[i]))                    # same length, so positions still compare
+    if first:
+        return first[1]
+    m = re.fullmatch(r"\(?([a-u])\)?[.:]?", t.strip())
     return ord(m.group(1)) - 97 if m else -1
 
 
@@ -99,8 +102,10 @@ def selftest():
     for text, want in [("L: metamyelocyte", 11), ("The answer is (E) erythroblast.", 4), ("S: proerythroblast", 18),
                        ("This is a proerythroblast.", 18), ("Erythroblasts", 4), ("an abnormal eosinophil", 0),
                        ("Eosinophil", 5), ("immature lymphocyte", 9), ("It looks like an artifact", 1), ("U", 20),
-                       ("(c).", 2), ("K: lymphocyte\n", 10), ("a neutrophil", -1), ("blast or lymphocyte", -1), ("", -1),
-                       ("I cannot tell", -1)]:
+                       ("(c).", 2), ("K: lymphocyte\n", 10), ("a neutrophil", -1), ("", -1), ("I cannot tell", -1),
+                       ("Based on the image, the most likely cell type is a **lymphocyte**.\n\nIt is smaller than a blast", 10),
+                       ("Not an erythroblast: a proerythroblast or a blast", 4),
+                       ("Based on the image, it is impossible to determine the cell type.", -1)]:
         assert parse(text) == want, (text, parse(text), want)
     m = metrics([0, 0, 1, -1], [0, 1, 1, 1])        # class 0: F1 2/3, class 1: F1 1/2
     assert m["accuracy"] == 0.5 and m["unparsed"] == 1

@@ -139,7 +139,7 @@ decoding for the test.
 | Trainer | TRL's `SFTTrainer` | `transformers.Trainer` | One dependency fewer; with a custom collator they do the same job |
 | Checkpoints | Once, at the end | Every 250 steps, with resume | A four-hour run should survive an interruption |
 | Test tokens | 40 before, 20 after | 40 for both | Same protocol for both runs |
-| Answer parsing | Two formats | Those two, plus a bare class name or letter | Fairer to the untouched model, which may not use the trained format |
+| Answer parsing | Two formats | Those two, a bare letter, or the first class named | The untouched model answers in a sentence ("the most likely cell type is a **lymphocyte**") and then explains; under the notebook's two formats it would score zero for its phrasing alone |
 | Adapter at test time | Loaded through the pipeline | Loaded beside the weights, not merged | Merging into 16-bit weights would round part of the update away |
 
 LoRA variants that were considered and left out:

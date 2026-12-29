@@ -44,7 +44,7 @@ If the GPU runs out of memory in step 3, add `--batch 1`. An update always uses 
 | Prompt | The image, the question "What is the most likely cell type shown in the bone marrow smear image?" and the 21 options as `A: abnormal eosinophil` to `U: promyelocyte` |
 | Method | LoRA, rank 16, on every linear layer of the language model and the vision encoder; the model itself stays frozen at 16-bit precision |
 | Optimizer | AdamW, learning rate 2e-4 with linear decay, 16 images per update, one pass |
-| Scoring | Greedy decoding, up to 40 new tokens, thinking off. An answer counts when it names one class, as `L: metamyelocyte`, `(L) metamyelocyte`, the bare name, or the bare letter. |
+| Scoring | Greedy decoding, up to 40 new tokens, thinking off. An answer is read as `L: metamyelocyte`, `(L) metamyelocyte` or a bare letter; failing those, as the first class it names, because the untuned model answers in a sentence and then explains. |
 
 The settings follow Google's
 [fine-tuning notebook](https://github.com/Google-Health/medgemma/blob/main/notebooks/supervised_fine_tuning_with_hugging_face.ipynb)
