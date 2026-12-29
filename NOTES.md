@@ -134,7 +134,8 @@ decoding for the test.
 |:--|:--|:--|:--|
 | Model precision | 4-bit (QLoRA) | 16-bit | 48 GB is enough, so there is no quantisation loss |
 | Embeddings and output layer | Retrained in full | Frozen | The answers use existing tokens; freezing keeps the adapter small |
-| Gradient checkpointing | On | Off | Trades memory for speed, and memory is not short |
+| Gradient checkpointing | On | Off | Trades memory for speed; a smaller batch saves the memory instead |
+| Images per step | 4, four steps per update | 2, eight steps per update | At 16-bit without checkpointing, 4 ran out of memory (44 GB usable); an update is 16 images either way |
 | Trainer | TRL's `SFTTrainer` | `transformers.Trainer` | One dependency fewer; with a custom collator they do the same job |
 | Checkpoints | Once, at the end | Every 250 steps, with resume | A four-hour run should survive an interruption |
 | Test tokens | 40 before, 20 after | 40 for both | Same protocol for both runs |

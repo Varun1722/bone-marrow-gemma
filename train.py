@@ -18,7 +18,7 @@ _PROJ = r"(q_proj|k_proj|v_proj|o_proj|gate_proj|up_proj|down_proj)"
 TARGETS = rf".*language_model.*\.{_PROJ}|.*vision_tower.*\.{_PROJ}\.linear"
 
 
-def main(model_id=MODEL, per_class=2000, epochs=1.0, batch=4, lr=2e-4, out="runs/lora"):
+def main(model_id=MODEL, per_class=2000, epochs=1.0, batch=2, lr=2e-4, out="runs/lora"):
     import torch
     from peft import LoraConfig, get_peft_model
     from transformers import Trainer, TrainingArguments
@@ -64,7 +64,7 @@ if __name__ == "__main__":
     ap.add_argument("--model", dest="model_id", default=MODEL)
     ap.add_argument("--per-class", type=int, default=2000, help="at most this many training images of each cell type")
     ap.add_argument("--epochs", type=float, default=1.0)
-    ap.add_argument("--batch", type=int, default=4, help="images per step; halve it if the GPU runs out of memory")
+    ap.add_argument("--batch", type=int, default=2, help="images per step; 4 ran out of memory on a 48 GB GPU")
     ap.add_argument("--lr", type=float, default=2e-4)
     ap.add_argument("--out", default="runs/lora")
     main(**vars(ap.parse_args()))

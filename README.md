@@ -32,7 +32,7 @@ Steps 1 and 4 print accuracy and F1 and write `runs/base.json` and `runs/tuned.j
 the model gave. Step 3 writes the adapter and `train.json` (loss curve, time, peak memory) to `runs/lora/`. If it is
 interrupted, running the same command again resumes from the last checkpoint.
 
-If the GPU runs out of memory in step 3, add `--batch 2`.
+If the GPU runs out of memory in step 3, add `--batch 1`. An update always uses 16 images, whatever the batch.
 
 ## What it does
 
