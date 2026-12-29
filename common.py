@@ -54,7 +54,9 @@ def load(model_id, padding_side):
     proc = AutoProcessor.from_pretrained(model_id)
     proc.image_processor.max_soft_tokens = SOFT_TOKENS
     proc.tokenizer.padding_side = padding_side
-    model = AutoModelForMultimodalLM.from_pretrained(model_id, dtype=torch.bfloat16, device_map="auto")
+    # use_kernels=False: by default transformers fetches optimized kernels from the Hub whenever the model switches
+    # between eval and train mode, and those requests can hit the Hub's rate limit and stop a run
+    model = AutoModelForMultimodalLM.from_pretrained(model_id, dtype=torch.bfloat16, device_map="auto", use_kernels=False)
     return proc, model
 
 
