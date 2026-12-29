@@ -60,6 +60,45 @@ of 33.1 GB of GPU memory at two images per step. The run stopped at update 1,636
 was resumed from the checkpoint at update 1,500. Scoring the 1,000 images took 209 seconds before and 101 seconds
 after.
 
+### On images from another hospital
+
+The same two models, scored on 2,000 blood cell images from [PBC](https://huggingface.co/datasets/chehablab/PBC):
+another hospital, another instrument, blood smears instead of bone marrow, and healthy donors. None of it was used for
+training. The prompt still offers all 21 classes; ten of them occur in these images.
+
+| | Untouched model | Fine-tuned |
+|:--|--:|--:|
+| Accuracy | 6.9% | 68.0% |
+| Accuracy when neighbouring stages count as one | 7.0% | 83.1% |
+| Weighted F1 | 0.019 | 0.653 |
+| Macro F1 | 0.023 | 0.577 |
+| Answers outside the ten classes present | 407 | 28 |
+
+The second row treats band and segmented neutrophils as one family, and promyelocytes, myelocytes and
+metamyelocytes as another. The fine-tuned accuracy has a margin of about 2 percentage points either way.
+
+| Class | Images | Recall before | Recall after |
+|:--|--:|--:|--:|
+| Eosinophil | 419 | 0.00 | 0.99 |
+| Band neutrophil | 232 | 0.00 | 0.23 |
+| Erythroblast | 215 | 0.00 | 0.87 |
+| Segmented neutrophil | 212 | 0.00 | 1.00 |
+| Monocyte | 205 | 0.02 | 0.64 |
+| Myelocyte | 168 | 0.01 | 0.84 |
+| Basophil | 155 | 0.00 | 0.81 |
+| Lymphocyte | 153 | 0.84 | 0.16 |
+| Metamyelocyte | 151 | 0.00 | 0.47 |
+| Promyelocyte | 90 | 0.00 | 0.00 |
+
+* Most of what it learned carries over: accuracy is 68.0% here against 81.0% on the dataset it was trained on.
+* Two of the failures are about where a stage boundary is drawn. It calls 176 of the 232 band neutrophils segmented,
+  and 83 of the 90 promyelocytes myelocytes. The two datasets were labelled by different laboratories.
+* Lymphocytes are a real failure, not a boundary question: recall is 0.16, with 59 of 153 called myelocytes, 20
+  artefacts and 16 eosinophils. The untouched model's 0.84 is not skill, since it calls nearly every cell a
+  lymphocyte, but the fine-tuned model cannot be relied on for lymphocytes from this source.
+* Why lymphocytes fail was not investigated. These images are larger (360 x 363 pixels against 250 x 250) and frame
+  the cell differently, which is one possible cause.
+
 ## Running it
 
 You need one NVIDIA GPU with 48 GB of memory, Python 3.12, and a Hugging Face account that has accepted the terms on
