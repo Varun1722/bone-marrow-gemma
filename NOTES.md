@@ -141,7 +141,7 @@ decoding for the test.
 | Gradient checkpointing | On | Off | Trades memory for speed; a smaller batch saves the memory instead |
 | Images per step | 4, four steps per update | 2, eight steps per update | At 16-bit without checkpointing, 4 ran out of memory (44 GB usable); an update is 16 images either way |
 | Trainer | TRL's `SFTTrainer` | `transformers.Trainer` | One dependency fewer; with a custom collator they do the same job |
-| Checkpoints | Once, at the end | Every 250 steps, with resume | A four-hour run should survive an interruption |
+| Checkpoints | Once, at the end | Every 250 steps, with resume | A run of several hours should survive an interruption, and this one needed it |
 | Test tokens | 40 before, 20 after | 40 for both | Same protocol for both runs |
 | Answer parsing | Two formats | Those two, a bare letter, or the first class named | The untouched model answers in a sentence ("the most likely cell type is a **lymphocyte**") and then explains; under the notebook's two formats it would score zero for its phrasing alone |
 | Adapter at test time | Loaded through the pipeline | Loaded beside the weights, not merged | Merging into 16-bit weights would round part of the update away |

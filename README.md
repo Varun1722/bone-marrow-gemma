@@ -10,6 +10,7 @@ not in the list of public datasets MedGemma 2 was trained on. [NOTES.md](NOTES.m
 that were considered, and the sources.
 
 This is an experiment. Nothing here is validated for clinical use.
+
 ## Results
 
 One run, scored on the same 1,000 test images before and after.
@@ -58,7 +59,6 @@ Training covered 29,042 images in 1,816 updates of 16 images: about 2.1 hours at
 of 33.1 GB of GPU memory at two images per step. The run stopped at update 1,636 on a damaged image (see Limits) and
 was resumed from the checkpoint at update 1,500. Scoring the 1,000 images took 209 seconds before and 101 seconds
 after.
-
 
 ## Running it
 
