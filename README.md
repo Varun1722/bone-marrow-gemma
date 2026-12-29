@@ -2,7 +2,7 @@
 
 A LoRA fine-tune of [MedGemma 2 E4B](https://huggingface.co/google/medgemma-2-E4B-it) that teaches it to name the cell
 type in a microscope image of a bone marrow smear, choosing from 21 types, with a before-and-after test on the same
-images. It is sized for one NVIDIA L40S (48 GB) and a session of about five hours.
+images. On one NVIDIA L40S (48 GB) the whole experiment takes under three hours.
 
 Classifying these cells is how leukaemia and related diseases are diagnosed. The task was picked because image
 classification with a fixed label set is where MedGemma gains most from fine-tuning, and because this image type is
@@ -10,6 +10,55 @@ not in the list of public datasets MedGemma 2 was trained on. [NOTES.md](NOTES.m
 that were considered, and the sources.
 
 This is an experiment. Nothing here is validated for clinical use.
+## Results
+
+One run, scored on the same 1,000 test images before and after.
+
+| | Untouched model | Fine-tuned |
+|:--|--:|--:|
+| Accuracy | 14.5% | 81.0% |
+| Weighted F1 | 0.040 | 0.816 |
+| Macro F1 | 0.016 | 0.649 |
+| Answers that name no class | 6 | 0 |
+
+* The untouched model calls almost every cell a lymphocyte: 944 of its 1,000 answers. Lymphocytes are 145 of the test
+  images, and that is where its 14.5% comes from.
+* With 1,000 test images, the fine-tuned accuracy has a margin of about 2.4 percentage points either way (95%
+  interval).
+* The fine-tuned model's commonest mistakes are between neighbouring stages of one maturation line: segmented
+  neutrophils called band neutrophils (17 images) and promyelocytes called myelocytes (11).
+* Macro F1 is the average over the 19 classes that occur in the test images. It is lower than accuracy because the
+  rare classes do worse, and six of them have eight test images or fewer, too few to judge.
+
+| Class | Test images | Correct after fine-tuning | Recall |
+|:--|--:|--:|--:|
+| Segmented neutrophil | 183 | 159 | 0.87 |
+| Erythroblast | 173 | 150 | 0.87 |
+| Lymphocyte | 145 | 116 | 0.80 |
+| Artefact | 106 | 89 | 0.84 |
+| Promyelocyte | 82 | 59 | 0.72 |
+| Blast | 66 | 43 | 0.65 |
+| Band neutrophil | 56 | 45 | 0.80 |
+| Plasma cell | 41 | 38 | 0.93 |
+| Myelocyte | 31 | 24 | 0.77 |
+| Eosinophil | 30 | 29 | 0.97 |
+| Monocyte | 27 | 21 | 0.78 |
+| Not identifiable | 23 | 11 | 0.48 |
+| Metamyelocyte | 20 | 15 | 0.75 |
+| Proerythroblast | 8 | 7 | 0.88 |
+| Hairy cell | 4 | 2 | 0.50 |
+| Basophil | 2 | 1 | 0.50 |
+| Other cell | 1 | 1 | 1.00 |
+| Immature lymphocyte | 1 | 0 | 0.00 |
+| Smudge cell | 1 | 0 | 0.00 |
+
+Before fine-tuning the model got 143 of the lymphocytes and 2 of the blasts right, and nothing else.
+
+Training covered 29,042 images in 1,816 updates of 16 images: about 2.1 hours at 4.2 seconds per update, with a peak
+of 33.1 GB of GPU memory at two images per step. The run stopped at update 1,636 on a damaged image (see Limits) and
+was resumed from the checkpoint at update 1,500. Scoring the 1,000 images took 209 seconds before and 101 seconds
+after.
+
 
 ## Running it
 
@@ -70,8 +119,9 @@ for this model; [NOTES.md](NOTES.md) lists where this differs and why.
   Every other image in the three splits decodes cleanly.
 * Four classes have fewer than 60 training images. Accuracy is dominated by the common classes; macro F1 is the number
   that shows how the rare ones fare, and with 1,000 test images some rare classes have one example or none.
-* The labels themselves are hard to agree on. The network published with the dataset scores about 73% under strict
-  scoring (see NOTES.md), so that, not 100%, is the realistic ceiling.
+* The labels themselves are hard to agree on, so 100% is not attainable. The network published with the dataset
+  scores about 73% under strict scoring by my estimate (see NOTES.md); that figure is from different test images and
+  is not a like-for-like comparison with the 81% here.
 * One training pass over a capped subset, one seed.
 
 ## Licences and credit

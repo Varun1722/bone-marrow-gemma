@@ -123,6 +123,10 @@ classes are neighbouring stages of one maturation line, and experts disagree on 
 So the 91% of Google's tissue example is not the target here. Matching the low seventies would equal a specialist
 network trained on nearly five times as many images.
 
+The run scored 81.0%, above that estimate. The two figures are not like for like: theirs comes from cross-validation
+over the whole dataset, this one from 1,000 random test images, and the 73% is my own weighting of their table. On
+the three classes quoted above, this run's recall was 0.87, 0.65 and 0.77.
+
 ## Method, and where it differs from Google's notebook
 
 Kept from the notebook: LoRA rank 16, alpha 16, dropout 0.05, on every linear layer of the language model and the
@@ -151,23 +155,28 @@ LoRA variants that were considered and left out:
 
 ## Time budget
 
-| Stage | Time (*estimate*) |
-|:--|:--|
-| Install, download the model (15 GB) and the dataset (7 GB) | about 30 minutes |
-| Test the untouched model on 1,000 images | about 15 minutes |
-| Fine-tune on 29,042 images | 3 to 4.5 hours |
-| Test the fine-tuned model on the same 1,000 images | about 15 minutes |
+| Stage | Time (*estimate*) | Measured |
+|:--|:--|:--|
+| Install, download the model (15 GB) and the dataset (7 GB) | about 30 minutes | not timed |
+| Test the untouched model on 1,000 images | about 15 minutes | 3.5 minutes |
+| Fine-tune on 29,042 images | 3 to 4.5 hours | about 2.1 hours |
+| Test the fine-tuned model on the same 1,000 images | about 15 minutes | 1.7 minutes |
 
 The training figure is scaled from the notebook's note that 10,000 images take 1 to 1.5 hours on a 40 GB GPU, and
 assumes the L40S is about as fast. Running at 16-bit without gradient checkpointing should be quicker than that. The
 first minutes of the run show the real rate; `--per-class` shrinks the subset if it is too slow.
 
-## Checks on the first run
+## What went wrong on the first run
 
-* If the untouched model already scores high (above roughly 80%), there is little to gain and another dataset is the
-  better use of the session.
-* `runs/lora/train.json` records peak GPU memory and seconds, which settle the batch size and the time for any later
-  run.
+* Loading the model fetched optimized kernels from the Hugging Face Hub at every switch between evaluation and
+  training mode, which hit the Hub's rate limit and stopped training at its first step. The loader now passes
+  `use_kernels=False`.
+* Four images per step ran out of GPU memory (44 GB usable). Two images per step peaks at 33.1 GB.
+* One training image has a damaged JPEG stream and stopped the run at update 1,636, twice. Pillow now decodes its
+  readable part.
+* The answer parser rejected the untouched model's answers, which name a cell type in a sentence and then mention
+  others while explaining. That put the first baseline at 4.2%; read as the first class named, it is 14.5%. The
+  fine-tuned score was the same under both parsers.
 
 ## Not for clinical use
 
