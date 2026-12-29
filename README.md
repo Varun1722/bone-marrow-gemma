@@ -11,6 +11,10 @@ that were considered, and the sources.
 
 This is an experiment. Nothing here is validated for clinical use.
 
+The trained adapter is at
+[Neptunevg/medgemma-2-e4b-bone-marrow-lora](https://huggingface.co/Neptunevg/medgemma-2-e4b-bone-marrow-lora). It is a
+derivative of MedGemma and is covered by the same terms of use.
+
 ## Results
 
 One run, scored on the same 1,000 test images before and after.
