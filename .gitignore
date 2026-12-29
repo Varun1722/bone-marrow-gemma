@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+.env*
+
+# adapters, checkpoints and per-run results: large, and reproducible from the code
+runs/
+*.log
+nohup.out
