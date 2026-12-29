@@ -22,6 +22,10 @@ PROMPT = "What is the most likely cell type shown in the bone marrow smear image
 def subset(split, per_class=None, n=None, seed=42):
     """A shuffled part of one split: at most `per_class` images of each class, then the first `n` of those."""
     from datasets import load_dataset
+    from PIL import ImageFile
+    # One training image (a myelocyte) has a damaged JPEG stream and would stop a run when it comes up; this decodes
+    # what is readable. Dropping it instead would change the data order that a resumed run relies on.
+    ImageFile.LOAD_TRUNCATED_IMAGES = True
     ds = load_dataset(DATASET, split=split)
     assert ds.features["label"].names == ABBR, "the dataset's label order no longer matches ABBR"
     labels = list(ds["label"])
