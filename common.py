@@ -42,6 +42,21 @@ def subset(split, per_class=None, n=None, seed=42):
     return ds.select(idx[:n])
 
 
+PBC = "chehablab/PBC"       # blood cells imaged at another hospital; used for testing only, never for training
+# The PBC filename prefixes that name one of the classes above. Its platelets and unsorted granulocytes have no match.
+PBC_CLASS = dict(BA="BAS", EO="EOS", ERB="EBO", LY="LYT", MO="MON", MY="MYB", MMY="MMZ", PMY="PMO", BNE="NGB", SNE="NGS")
+
+
+def external(n=None, seed=42):
+    """The first `n` of the shuffled PBC images whose type is one of our classes, labelled with our class numbers."""
+    from datasets import load_dataset
+    ds = load_dataset(PBC, split="train")
+    idx = [i for i, s in enumerate(ds["cell_subtype"]) if s in PBC_CLASS]
+    random.Random(seed).shuffle(idx)
+    ds = ds.select(idx[:n])
+    return ds.remove_columns("label").add_column("label", [ABBR.index(PBC_CLASS[s]) for s in ds["cell_subtype"]])
+
+
 def messages(image=None, label=None):
     """The chat for one cell: the image and the question, and the answer when `label` is given (training)."""
     picture = {"type": "image"} if image is None else {"type": "image", "image": image}

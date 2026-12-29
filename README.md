@@ -83,6 +83,16 @@ interrupted, running the same command again resumes from the last checkpoint.
 
 If the GPU runs out of memory in step 3, add `--batch 1`. An update always uses 16 images, whatever the batch.
 
+To see whether the fine-tuned model works on images from somewhere else, score it on
+[PBC](https://huggingface.co/datasets/chehablab/PBC): single blood cells photographed at the Hospital Clinic of
+Barcelona on a different instrument. Ten of its cell types are among the 21 here (14,543 images); none of it is used
+for training, and the prompt is unchanged.
+
+```bash
+python3 evaluate.py --tag pbc_base --data pbc --n 2000
+python3 evaluate.py --tag pbc_tuned --data pbc --n 2000 --adapter runs/lora
+```
+
 ## What it does
 
 | | |
@@ -129,6 +139,10 @@ for this model; [NOTES.md](NOTES.md) lists where this differs and why.
 The dataset is CC BY 4.0: Matek, C., Krappe, S., Münzenmayer, C., Haferlach, T., & Marr, C. (2021). *An
 Expert-Annotated Dataset of Bone Marrow Cytology in Hematologic Malignancies* [Data set]. The Cancer Imaging Archive.
 https://doi.org/10.7937/TCIA.AXH3-T579
+
+PBC is CC BY 4.0: Acevedo, A., Merino, A., Alférez, S., Molina, Á., Boldú, L., & Rodellar, J. (2020). *A dataset for
+microscopic peripheral blood cell images for development of automatic recognition systems* [Data set]. Mendeley Data.
+https://doi.org/10.17632/snkd93bnjr.1
 
 MedGemma is released under Google's
 [Health AI Developer Foundations terms of use](https://developers.google.com/health-ai-developer-foundations/terms).
