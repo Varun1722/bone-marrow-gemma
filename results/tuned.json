@@ -1,0 +1,5014 @@
+{
+ "tag": "tuned",
+ "model": "google/medgemma-2-E4B-it",
+ "adapter": "runs/lora",
+ "n": 1000,
+ "accuracy": 0.81,
+ "f1_weighted": 0.81640240313449,
+ "f1_macro": 0.6493221745187939,
+ "unparsed": 0,
+ "seconds": 101,
+ "rows": [
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos>"
+  },
+  {
+   "ref": "PLM",
+   "pred": "PLM",
+   "text": "T: plasma cell<turn|><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "PLM",
+   "text": "T: plasma cell<turn|><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos>"
+  },
+  {
+   "ref": "PLM",
+   "pred": "PLM",
+   "text": "T: plasma cell<turn|><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "NIF",
+   "text": "Q: not identifiable<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "PEB",
+   "text": "S: proerythroblast<turn|>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "NIF",
+   "text": "Q: not identifiable<turn|><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PLM",
+   "pred": "PLM",
+   "text": "T: plasma cell<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "OTH",
+   "pred": "OTH",
+   "text": "R: other cell<turn|><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NIF",
+   "pred": "NIF",
+   "text": "Q: not identifiable<turn|><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "HAC",
+   "text": "H: hairy cell<turn|><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NIF",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "NIF",
+   "pred": "NIF",
+   "text": "Q: not identifiable<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "PLM",
+   "pred": "PLM",
+   "text": "T: plasma cell<turn|><eos><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PEB",
+   "pred": "PEB",
+   "text": "S: proerythroblast<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NIF",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PEB",
+   "text": "S: proerythroblast<turn|>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "PEB",
+   "text": "S: proerythroblast<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "PEB",
+   "pred": "PEB",
+   "text": "S: proerythroblast<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NIF",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "PLM",
+   "pred": "PLM",
+   "text": "T: plasma cell<turn|><eos><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "PLM",
+   "pred": "PLM",
+   "text": "T: plasma cell<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "NIF",
+   "text": "Q: not identifiable<turn|>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "PLM",
+   "pred": "PLM",
+   "text": "T: plasma cell<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "PLM",
+   "pred": "PLM",
+   "text": "T: plasma cell<turn|><eos><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "ART",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos>"
+  },
+  {
+   "ref": "LYI",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "PLM",
+   "pred": "PLM",
+   "text": "T: plasma cell<turn|>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "ART",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "NIF",
+   "text": "Q: not identifiable<turn|><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PLM",
+   "pred": "PLM",
+   "text": "T: plasma cell<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PEB",
+   "pred": "PEB",
+   "text": "S: proerythroblast<turn|>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "PLM",
+   "pred": "PLM",
+   "text": "T: plasma cell<turn|><eos><eos>"
+  },
+  {
+   "ref": "PLM",
+   "pred": "PLM",
+   "text": "T: plasma cell<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PEB",
+   "pred": "PEB",
+   "text": "S: proerythroblast<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "NIF",
+   "text": "Q: not identifiable<turn|><eos><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "MON",
+   "text": "M: monocyte<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|>"
+  },
+  {
+   "ref": "NIF",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "NIF",
+   "text": "Q: not identifiable<turn|><eos><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "PEB",
+   "text": "S: proerythroblast<turn|>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "ART",
+   "pred": "NIF",
+   "text": "Q: not identifiable<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "ART",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|>"
+  },
+  {
+   "ref": "ART",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "PLM",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos>"
+  },
+  {
+   "ref": "HAC",
+   "pred": "HAC",
+   "text": "H: hairy cell<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NIF",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PEB",
+   "text": "S: proerythroblast<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PEB",
+   "pred": "PEB",
+   "text": "S: proerythroblast<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "HAC",
+   "text": "H: hairy cell<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "PLM",
+   "text": "T: plasma cell<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "HAC",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NIF",
+   "pred": "NIF",
+   "text": "Q: not identifiable<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PLM",
+   "pred": "PLM",
+   "text": "T: plasma cell<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PLM",
+   "pred": "PLM",
+   "text": "T: plasma cell<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "PEB",
+   "text": "S: proerythroblast<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "PEB",
+   "pred": "PEB",
+   "text": "S: proerythroblast<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "PLM",
+   "pred": "PLM",
+   "text": "T: plasma cell<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "PLM",
+   "pred": "PLM",
+   "text": "T: plasma cell<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "NIF",
+   "text": "Q: not identifiable<turn|>"
+  },
+  {
+   "ref": "PLM",
+   "pred": "PLM",
+   "text": "T: plasma cell<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos>"
+  },
+  {
+   "ref": "NIF",
+   "pred": "NIF",
+   "text": "Q: not identifiable<turn|>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NIF",
+   "pred": "NIF",
+   "text": "Q: not identifiable<turn|><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos>"
+  },
+  {
+   "ref": "PLM",
+   "pred": "PLM",
+   "text": "T: plasma cell<turn|><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NIF",
+   "pred": "NIF",
+   "text": "Q: not identifiable<turn|><eos><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PEB",
+   "text": "S: proerythroblast<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NIF",
+   "pred": "NIF",
+   "text": "Q: not identifiable<turn|><eos><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "NIF",
+   "text": "Q: not identifiable<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "MON",
+   "text": "M: monocyte<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PLM",
+   "pred": "PLM",
+   "text": "T: plasma cell<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "PLM",
+   "pred": "PLM",
+   "text": "T: plasma cell<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "PLM",
+   "pred": "PLM",
+   "text": "T: plasma cell<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "PLM",
+   "pred": "PLM",
+   "text": "T: plasma cell<turn|><eos><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "HAC",
+   "pred": "HAC",
+   "text": "H: hairy cell<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|><eos>"
+  },
+  {
+   "ref": "PLM",
+   "pred": "PLM",
+   "text": "T: plasma cell<turn|><eos><eos>"
+  },
+  {
+   "ref": "PLM",
+   "pred": "PLM",
+   "text": "T: plasma cell<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "PLM",
+   "text": "T: plasma cell<turn|><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "MON",
+   "text": "M: monocyte<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "NIF",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos>"
+  },
+  {
+   "ref": "HAC",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NIF",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "PLM",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "NIF",
+   "text": "Q: not identifiable<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "NIF",
+   "text": "Q: not identifiable<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PEB",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "PEB",
+   "text": "S: proerythroblast<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "PEB",
+   "text": "S: proerythroblast<turn|>"
+  },
+  {
+   "ref": "PLM",
+   "pred": "PLM",
+   "text": "T: plasma cell<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|>"
+  },
+  {
+   "ref": "PLM",
+   "pred": "PLM",
+   "text": "T: plasma cell<turn|><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos>"
+  },
+  {
+   "ref": "PLM",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "NIF",
+   "text": "Q: not identifiable<turn|><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NIF",
+   "text": "Q: not identifiable<turn|><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "NIF",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos>"
+  },
+  {
+   "ref": "NIF",
+   "pred": "NIF",
+   "text": "Q: not identifiable<turn|><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "PLM",
+   "pred": "PLM",
+   "text": "T: plasma cell<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PEB",
+   "pred": "PEB",
+   "text": "S: proerythroblast<turn|>"
+  },
+  {
+   "ref": "NIF",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NIF",
+   "pred": "NIF",
+   "text": "Q: not identifiable<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "PLM",
+   "pred": "PLM",
+   "text": "T: plasma cell<turn|><eos><eos>"
+  },
+  {
+   "ref": "NIF",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PEB",
+   "text": "S: proerythroblast<turn|>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NIF",
+   "pred": "NIF",
+   "text": "Q: not identifiable<turn|><eos><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "PLM",
+   "pred": "PLM",
+   "text": "T: plasma cell<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NIF",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "ART",
+   "pred": "NIF",
+   "text": "Q: not identifiable<turn|>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos>"
+  },
+  {
+   "ref": "PLM",
+   "pred": "PLM",
+   "text": "T: plasma cell<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NIF",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|>"
+  },
+  {
+   "ref": "NIF",
+   "pred": "NIF",
+   "text": "Q: not identifiable<turn|><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "NIF",
+   "text": "Q: not identifiable<turn|><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos>"
+  },
+  {
+   "ref": "PLM",
+   "pred": "PLM",
+   "text": "T: plasma cell<turn|><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "NIF",
+   "text": "Q: not identifiable<turn|><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "PLM",
+   "pred": "PLM",
+   "text": "T: plasma cell<turn|><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos>"
+  },
+  {
+   "ref": "PLM",
+   "pred": "PLM",
+   "text": "T: plasma cell<turn|><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "PLM",
+   "pred": "PLM",
+   "text": "T: plasma cell<turn|><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos>"
+  },
+  {
+   "ref": "PLM",
+   "pred": "PLM",
+   "text": "T: plasma cell<turn|><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "PLM",
+   "pred": "PLM",
+   "text": "T: plasma cell<turn|><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "KSC",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PEB",
+   "text": "S: proerythroblast<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "NIF",
+   "text": "Q: not identifiable<turn|><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "NIF",
+   "text": "Q: not identifiable<turn|><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "PLM",
+   "pred": "PLM",
+   "text": "T: plasma cell<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "PLM",
+   "pred": "PLM",
+   "text": "T: plasma cell<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "PMO",
+   "text": "U: promyelocyte<turn|><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "NIF",
+   "text": "Q: not identifiable<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BLA",
+   "pred": "BLA",
+   "text": "D: blast<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "ART",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  }
+ ],
+ "data": "test"
+}

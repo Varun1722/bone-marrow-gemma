@@ -182,6 +182,7 @@ for this model; [NOTES.md](NOTES.md) lists where this differs and why.
 | `evaluate.py` | Scores the model, with or without an adapter, on the test images |
 | `train.py` | The LoRA fine-tune |
 | `NOTES.md` | Why this model, this task and this dataset; what was ruled out; time estimates; sources |
+| `results/` | The run behind the numbers above. One file per scoring run, with every answer the model gave and the true class: `base` and `tuned` (1,000 test images), `tuned_full` (all 17,135), `pbc_base` and `pbc_tuned` (the other hospital). `train.json` has the loss curve; its `seconds` covers only the part after the resume. |
 
 ## Limits
 

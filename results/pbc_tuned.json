@@ -1,0 +1,10014 @@
+{
+ "tag": "pbc_tuned",
+ "model": "google/medgemma-2-E4B-it",
+ "adapter": "runs/lora",
+ "data": "pbc",
+ "n": 2000,
+ "accuracy": 0.6795,
+ "f1_weighted": 0.6525299961477632,
+ "f1_macro": 0.5765009166033642,
+ "unparsed": 0,
+ "seconds": 200,
+ "rows": [
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MON",
+   "text": "M: monocyte<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "NIF",
+   "text": "Q: not identifiable<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "NIF",
+   "text": "Q: not identifiable<turn|>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "BAS",
+   "text": "C: basophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "BAS",
+   "text": "C: basophil<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "NIF",
+   "text": "Q: not identifiable<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "BAS",
+   "text": "C: basophil<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "BAS",
+   "text": "C: basophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "NIF",
+   "text": "Q: not identifiable<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "BAS",
+   "text": "C: basophil<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "LYT",
+   "text": "K: lymphocyte<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "ART",
+   "text": "B: artefact<turn|><eos><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MON",
+   "text": "M: monocyte<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|>"
+  },
+  {
+   "ref": "MON",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MYB",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EOS",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "MMZ",
+   "pred": "MMZ",
+   "text": "L: metamyelocyte<turn|>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "MON",
+   "text": "M: monocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "EBO",
+   "text": "E: erythroblast<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "PMO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGS",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "MON",
+   "pred": "NGS",
+   "text": "P: segmented neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "BAS",
+   "pred": "BAS",
+   "text": "C: basophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "NGB",
+   "pred": "NGB",
+   "text": "O: band neutrophil<turn|><eos><eos>"
+  },
+  {
+   "ref": "EBO",
+   "pred": "MYB",
+   "text": "N: myelocyte<turn|><eos><eos>"
+  },
+  {
+   "ref": "LYT",
+   "pred": "EOS",
+   "text": "F: eosinophil<turn|><eos><eos>"
+  }
+ ]
+}
